@@ -2,16 +2,32 @@
 <h3 align="center">A passionate DevOps Engineer from Bangladesh</h3>
 ## My Certifications:
 
-- **AWS Certified Solutions Architect – Associate** <img src="https://images.credly.com/size/340x340/images/95607911-3464-470c-9eb1-d8549a6be711/image.png" alt="AWS Solutions Architect Associate" width="50" height="50" style="border-radius: 50%;"/> <a href="https://www.credly.com/badges/95607911-3464-470c-9eb1-d8549a6be711/linked_in" target="_blank">View Certificate</a>
+- **AWS Certified Solutions Architect – Associate**  
+  <a href="https://www.credly.com/badges/95607911-3464-470c-9eb1-d8549a6be711/linked_in" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Solutions Architect Associate" width="50" height="50" style="border-radius: 50%; vertical-align: middle;" />
+    View Certificate
+  </a>
 
-- **Red Hat Certified Specialist in Virtualization (RHCVA)** <img src="https://images.credly.com/images/f9b4de93-3647-41b9-a29c-9da66464a277/image.png" alt="RHCVA" width="50" height="50" style="border-radius: 50%;"/> <a href="https://www.credly.com/badges/d2064e3e-d561-41a0-be83-5f0c07204b20/linked_in_profile" target="_blank">View Certificate</a>
+- **Red Hat Certified Specialist in Virtualization (RHCVA)**  
+  <a href="https://www.credly.com/badges/d2064e3e-d561-41a0-be83-5f0c07204b20/linked_in_profile" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/f9b4de93-3647-41b9-a29c-9da66464a277/image.png" alt="RHCVA" width="50" height="50" style="border-radius: 50%; vertical-align: middle;" />
+    View Certificate
+  </a>
 
-- **Red Hat Certified Engineer (RHCE)** <img src="https://images.credly.com/size/340x340/images/19c4e804-54fe-4857-b022-7cfd5520596c/image.png" alt="RHCE" width="50" height="50" style="border-radius: 50%;"/> <a href="https://www.credly.com/badges/d2064e3e-d561-41a0-be83-5f0c07204b20/linked_in_profile" target="_blank">View Certificate</a>
+- **Red Hat Certified Engineer (RHCE)**  
+  <a href="https://www.credly.com/badges/REPLACE_WITH_RHCE_BADGE_ID/linked_in_profile" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/7d4ee7c1-e4ef-434c-897b-7e2161243428/blob" alt="RHCE" width="50" height="50" style="border-radius: 50%; vertical-align: middle;" />
+    View Certificate
+  </a>
 
-- **Red Hat Certified System Administrator (RHCSA)** <img src="https://images.credly.com/size/340x340/images/572de0ba-2c59-4816-a59d-b0e1687e45ee/image.png" alt="RHCSA" width="50" height="50" style="border-radius: 50%;"/> <a href="https://www.credly.com/badges/c8d31ecd-105d-4265-9446-a045548a1e61/linked_in_profile" target="_blank">View Certificate</a>
+- **Red Hat Certified System Administrator (RHCSA)**  
+  <a href="https://www.credly.com/badges/c8d31ecd-105d-4265-9446-a045548a1e61/linked_in_profile" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/572de0ba-2c59-4816-a59d-b0e1687e45ee/image.png" alt="RHCSA" width="50" height="50" style="border-radius: 50%; vertical-align: middle;" />
+    View Certificate
+  </a>
 
-- **Cisco IT Essentials Certified** <img src="https://media.licdn.com/dms/image/D560BAQHS78gBm1EgiA/company-logo_100_100/0/1717256317061/cisco_logo?e=1727308800&v=beta&t=zQ2KF153nczNePupB_vLPwulRb1mcpYNQt2DFF_Zo1A" alt="Cisco" width="50" height="50" style="border-radius: 50%;"/>
-
+- **Cisco IT Essentials Certified**  
+  <img src="https://media.licdn.com/dms/image/D560BAQHS78gBm1EgiA/company-logo_100_100/0/1717256317061/cisco_logo?e=1727308800&v=beta&t=zQ2KF153nczNePupB_vLPwulRb1mcpYNQt2DFF_Zo1A" alt="Cisco" width="50" height="50" style="border-radius: 50%; vertical-align: middle;" />
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sheakimran&label=Profile%20views&color=0e75b6&style=flat" alt="sheakimran" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sheakimran" alt="sheakimran" /></a> </p>
